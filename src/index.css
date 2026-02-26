@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded-md transition-all duration-200 font-medium;
+  }
+  
+  .btn--primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700 active:scale-95;
+  }
+  
+  .btn--outline {
+    @apply border border-gray-300 text-gray-700 hover:bg-gray-100 active:scale-95;
+  }
+
+  .product-card {
+    @apply bg-white rounded-xl shadow-sm border overflow-hidden hover:shadow-md transition-shadow cursor-pointer flex flex-col h-full;
+  }
+
+  .product-card__image-wrapper {
+    @apply h-48 bg-white p-4 flex items-center justify-center;
+  }
+
+  .product-card__image {
+    @apply max-h-full object-contain hover:scale-105 transition-transform duration-300;
+  }
+
+  .product-card__body {
+    @apply p-4 flex flex-col flex-grow;
+  }
+
+  .product-card__category {
+    @apply text-xs text-gray-400 uppercase tracking-tighter mb-1;
+  }
+
+  .product-card__title {
+    @apply font-bold text-gray-800 line-clamp-2 h-12 mb-3 leading-tight text-sm;
+  }
+
+  .product-card__footer {
+    @apply flex justify-between items-center mt-auto;
+  }
+
+  .product-card__price {
+    @apply font-black text-lg text-blue-600;
+  }
+
+  .header {
+    @apply bg-white border-b sticky top-0 z-50 shadow-sm;
+  }
+
+  .header__container {
+    @apply container mx-auto px-4 h-16 flex items-center justify-between;
+  }
+
+  .header__logo {
+    @apply text-xl font-black text-blue-600 tracking-tight;
+  }
+
+  .header__nav {
+    @apply hidden md:flex items-center gap-8;
+  }
+
+  .header__nav-link {
+    @apply text-gray-600 hover:text-blue-600 font-medium transition relative;
+  }
+
+  .header__cart-badge {
+    @apply absolute -top-2 -right-4 bg-red-500 text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center;
+  }
+
+  .pagination {
+    @apply flex gap-2 items-center;
+  }
+
+  .pagination__btn {
+    @apply px-3 py-1 border rounded hover:bg-gray-50 disabled:opacity-50 transition;
+  }
+
+  .pagination__btn--active {
+    @apply bg-blue-600 border-blue-600 text-white hover:bg-blue-700;
+  }
+
+  .loading {
+    @apply flex flex-col items-center justify-center min-h-[50vh];
+  }
+
+  .loading__spinner {
+    @apply w-12 h-12 border-4 border-blue-200 border-t-blue-600 rounded-full animate-spin mb-4;
+  }
+}
